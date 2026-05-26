@@ -1,0 +1,159 @@
+.hafalan-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.hafalan-card.completed {
+  border-color: #1D9E75;
+  background: #f6fdfa;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.card-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+}
+
+.card-category {
+  font-size: 12px;
+  color: #888;
+  background: #f0f0f0;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.card-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 10px;
+  background: #e8e8e8;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #1D9E75;
+  border-radius: 5px;
+  transition: width 0.2s;
+}
+
+.progress-text {
+  font-size: 13px;
+  color: #666;
+  white-space: nowrap;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.card-actions button {
+  padding: 6px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.card-actions button:hover {
+  border-color: #1D9E75;
+}
+
+.card-actions .btn-increment {
+  background: #1D9E75;
+  color: #fff;
+  border-color: #1D9E75;
+}
+
+.card-actions .btn-increment:hover {
+  background: #178a63;
+}
+
+.card-actions .btn-decrement:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.card-actions .btn-delete {
+  color: #d32f2f;
+  border-color: #f5c6c6;
+}
+
+.card-actions .btn-delete:hover {
+  background: #d32f2f;
+  color: #fff;
+  border-color: #d32f2f;
+}
+
+.hafalan-card.editing {
+  border-color: #1D9E75;
+}
+
+.card-edit-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.card-edit-form input {
+  padding: 8px 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  flex: 1;
+  min-width: 120px;
+}
+
+.card-edit-form input:focus {
+  outline: none;
+  border-color: #1D9E75;
+}
+
+.card-edit-actions {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.card-edit-actions button {
+  padding: 6px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.card-edit-actions button:first-child {
+  background: #1D9E75;
+  color: #fff;
+  border-color: #1D9E75;
+}
+
+.card-edit-actions button:first-child:hover {
+  background: #178a63;
+}
